@@ -1,0 +1,8 @@
+# Ignore unused demo lockfile inside third-party ghostty-web package
+vulnerabilities:
+  - id: CVE-2026-140009
+    paths:
+      - node_modules/.bun/ghostty-web@github+anomalyco+ghostty-web+e91e38a/node_modules/ghostty-web/demo/bun.lock
+  - id: CVE-2026-48779
+    paths:
+      - node_modules/.bun/ghostty-web@github+anomalyco+ghostty-web+e91e38a/node_modules/ghostty-web/demo/bun.lock
